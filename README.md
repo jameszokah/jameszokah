@@ -23,7 +23,7 @@
 
 
 
-I’m a **full-stack developer** blending tech with thought. 4+ years exploring digital ecosystems, crafting applications powered by AI, ML, and human-centered design.
+I’m a **full-stack developer** blending tech with thought. 5+ years exploring digital ecosystems, crafting applications powered by AI, ML, and human-centered design.
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jameszokah&label=Profile%20views&color=0e75b6&style=flat" alt="jameszokah" /> </p>
