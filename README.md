@@ -1,33 +1,23 @@
-# Hey, I’m James 👋
+# James Zokah
 
-**Full-Stack & AI Engineer | Founder of Creelo**
+**Full-stack & AI engineer.** I build creative tools and the software that keeps AI agents on task.
 
-I build production AI products and the full-stack systems behind them. Most of my work sits where AI agents, long-running workflows, and interactive web apps meet.
+[Portfolio](https://jammi.creelo.dev/) · [LinkedIn](https://www.linkedin.com/in/jameszokah/) · [Read some code](https://github.com/jameszokah/alda)
 
-[Portfolio](https://jammi.creelo.dev/) · [LinkedIn](https://www.linkedin.com/in/jameszokah/) · [Public code sample](https://github.com/jameszokah/alda)
+[![A look at Creelo, my AI filmmaking workspace](https://jammi.creelo.dev/images/projects/creelo.webp)](https://creelo.app/)
 
-## 🎬 Selected work
+**[Creelo](https://creelo.app/)** · I built it solo. Move a camera through a 3D scene, capture motion, then cut the shot on a video timeline.
 
-**[Creelo](https://creelo.app/) · AI filmmaking platform**  
-I built Creelo solo, from an empty repository to a live product with a 3D scene editor, motion capture, and a multi-track video timeline. Its backend handles long-running generation and rendering jobs, and its MCP server lets agents drive generation, editing, and publishing.
+**[Reely](https://www.youtube.com/watch?v=c3ihqWo1u0o)** · One agent writes the code. Another checks that it works. [Watch the demo](https://www.youtube.com/watch?v=c3ihqWo1u0o).
 
-**[Reely](https://www.youtube.com/watch?v=c3ihqWo1u0o) · Autonomous software development factory**  
-Reely coordinates investigation, planning, implementation, and independent verification. It carries task state across stages and gives people oversight of what runs.
+**[Agentic Realty](https://agenticrealty.co/)** · Fifteen production workflows keep a real estate agency’s WhatsApp line running in English, Twi, and Pidgin.
 
-**[Agentic Realty](https://agenticrealty.co/) · Multilingual WhatsApp automation**  
-I shipped 15 production workflows that run a real estate agency’s WhatsApp line around the clock in English, Twi, and Pidgin.
+At **ShaQ Express**, my work helped lift ordering conversion by **35%**. Real-time tracking cut support inquiries by **60%**.
 
-## What shipped at ShaQ Express
+### On the workbench
 
-I led frontend engineering for a nationwide ordering platform, helping increase **ordering conversion by 35%**. I also built real-time passport and package tracking that reduced **customer service inquiries by 60%**.
+I’m learning **embedded systems and microcontrollers**. It’s a nice change of pace from debugging things in a browser.
 
-## 🧰 Toolkit
+`TypeScript` · `React` · `Next.js` · `Node.js` · `Python` · `FastAPI` · `Flutter` · `MCP`
 
-- **Web and mobile** · TypeScript, React, Next.js, Flutter
-- **Backend and AI** · Node.js, Python, FastAPI, PostgreSQL, MCP, agent orchestration
-
-## 🔧 Learning now
-
-I’m learning **embedded systems and microcontrollers**. I’m curious about what happens between writing code, flashing a board, and getting that first LED to blink.
-
-> **Ask me about** how I design retries for long-running renders or how Reely verifies an implementation before calling it done.
+![Profile views](https://komarev.com/ghpvc/?username=jameszokah&label=Profile%20views&color=0e75b6&style=flat)
