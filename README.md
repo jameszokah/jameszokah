@@ -18,6 +18,6 @@ At **ShaQ Express**, my work helped lift ordering conversion by **35%**. Real-ti
 
 I’m learning **embedded systems and microcontrollers**. It’s a nice change of pace from debugging things in a browser.
 
-`TypeScript` · `React` · `Next.js` · `Node.js` · `Python` · `FastAPI` · `Flutter` · `MCP`
+`Rust` · `TypeScript` · `React` · `Next.js` · `Node.js` · `Python` · `FastAPI` · `Flutter` · `MCP`
 
 ![Profile views](https://komarev.com/ghpvc/?username=jameszokah&label=Profile%20views&color=0e75b6&style=flat)
